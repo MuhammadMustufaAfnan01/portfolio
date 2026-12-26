@@ -161,9 +161,7 @@ export default function Home() {
             About <span>Me</span>
           </h2>
           <p className="section-description">
-            I&apos;m a passionate web developer who enjoys building clean,
-            functional and beautiful websites. I love learning new technologies
-            and solving real-world problems through code.
+            Full-stack developer crafting clean, functional web experiences—turning complex problems into simple, maintainable code.
           </p>
 
           <div className="stats">
