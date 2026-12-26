@@ -6,9 +6,6 @@ export const metadata = {
   openGraph: {
     siteName: "Muhammad Mustufa Afnan",
   },
-  verification: {
-    google: "PASTE_YOUR_VERIFICATION_CODE_HERE",
-  },
 };
 
 export default function RootLayout({ children }) {
